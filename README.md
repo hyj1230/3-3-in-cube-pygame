@@ -8,7 +8,6 @@
 
 > 原作：有思想的不定积分  
 > 改编：hyj1230  
-> 原仓库：<https://github.com/hyj1230/3-3-in-cube-pygame>
 
 ![标题界面](https://gcore.jsdelivr.net/gh/hyj1230/3-3-in-cube-pygame@main/docs/screenshots/title.jpg)
 
