@@ -134,6 +134,8 @@ python -m unittest discover -s tests -v
 
 ## 关于这次重构
 
+原版存档：[纸中立方](https://github.com/InverseSkyTeam/ins-creations-archive/tree/main/29968040/python-43910340)
+
 原版约 850 行代码，分布在 `main.py`、`game.py`、`gamedata.py` 三个文件里，流程、绘制和关卡数据耦合在一起。本次重构主要做了：
 
 - 用 `App` + 场景类拆分启动、标题、漫画、游戏流程，去掉层层嵌套的死循环和全局可变状态；
