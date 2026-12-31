@@ -1,3 +1,5 @@
+<!-- 截图通过 jsDelivr 外链引用（GitHub 会代理到 camo），以避开 raw.githubusercontent.com 在部分网络下无法访问的问题。 -->
+
 # 纸中立方 (3^3 in cube)
 
 一个用 **Pygame** 实现的立方体解谜小游戏。
@@ -8,15 +10,15 @@
 > 改编：hyj1230  
 > 原仓库：<https://github.com/hyj1230/3-3-in-cube-pygame>
 
-![标题界面](docs/screenshots/title.png)
+![标题界面](https://gcore.jsdelivr.net/gh/hyj1230/3-3-in-cube-pygame@main/docs/screenshots/title.jpg)
 
 ## 游戏截图
 
 | 漫画引导 | 普通模式 |
 | --- | --- |
-| ![漫画引导](docs/screenshots/guide.png) | ![普通模式](docs/screenshots/gameplay.png) |
+| ![漫画引导](https://gcore.jsdelivr.net/gh/hyj1230/3-3-in-cube-pygame@main/docs/screenshots/guide.jpg) | ![普通模式](https://gcore.jsdelivr.net/gh/hyj1230/3-3-in-cube-pygame@main/docs/screenshots/gameplay.jpg) |
 | **作弊模式** | **通关** |
-| ![作弊模式](docs/screenshots/gameplay_cheat.png) | ![通关](docs/screenshots/finish.png) |
+| ![作弊模式](https://gcore.jsdelivr.net/gh/hyj1230/3-3-in-cube-pygame@main/docs/screenshots/gameplay_cheat.jpg) | ![通关](https://gcore.jsdelivr.net/gh/hyj1230/3-3-in-cube-pygame@main/docs/screenshots/finish.jpg) |
 
 ## 玩法
 
