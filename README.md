@@ -90,6 +90,7 @@ python -m unittest discover -s tests -v
 
 ```text
 .
+├── LICENSE                 # MITNC-1.1 许可证
 ├── main.py                 # 入口
 ├── requirements.txt
 ├── game/
@@ -163,6 +164,12 @@ python -m unittest discover -s tests -v
 - 原版改编：**hyj1230**
 - 部分图片素材来源于共创世界 POCO 的《超阀》。
 
-本仓库未附带开源许可证；代码和美术素材的版权归各原作者所有。若素材或内容侵犯了你的权益，请告知删除。
-
 `assets/images/background_alt.png` 与 `assets/images/title_alt.png` 是旧版留下的备用背景 / 标题图，当前代码没有引用。
+
+## 许可证
+
+本项目源代码和文档采用 **MITNC-1.1（MIT + No Capture License）** 授权，完整条款见 [LICENSE](LICENSE)，协议原文见 [the-shop/mitnc](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)。
+
+该许可证以 MIT 为基础，但**不是 OSI 认可的开源许可证**，GitHub 会将其标记为 `Other`（source-available）。`NC` 指 **No Capture**，不是 Creative Commons 的非商业（NonCommercial）限制：除 LICENSE 第 2 条定义的被排除方外，商业使用、修改和再分发都是允许的。
+
+`assets/` 中来自原版或共创世界 POCO《超阀》的图片等第三方素材，版权仍归各自原作者所有，不在本项目的 MITNC-1.1 授权范围内。若你是权利人并希望下架相关内容，请联系我。
